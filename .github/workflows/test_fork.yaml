@@ -100,7 +100,7 @@ jobs:
       checks: write
       pull-requests: read
     steps:
-      - uses: actions/github-script@v7
+      - uses: actions/github-script@v9
         id: update-check-run
         env:
           number: ${{ github.event.client_payload.pull_request.number }}
